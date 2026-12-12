@@ -7,11 +7,11 @@ public:
         for (int x : nums) {
             a.push_back(abs(x));
         }
+        int n = a.size();
+         
+        sort(a.begin(), a.end() );
 
          
-        sort(a.begin(), a.end(), greater<long long>());
-
-         
-        return 100000LL * a[0] * a[1];
+        return 100000LL * a[n-1] * a[n-2];
     }
 };
